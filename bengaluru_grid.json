@@ -1,0 +1,409 @@
+{
+  "description": "Coverage Grid - Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+  "location": "Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+  "total_locations": 57,
+  "radius_km": 2,
+  "spacing_km": 3.8,
+  "created_date": "2026-02-06",
+  "locations": [
+    {
+      "grid": 1,
+      "lat": 13.122614,
+      "lon": 77.584248,
+      "name": "Point 1",
+      "radius_km": 2
+    },
+    {
+      "grid": 2,
+      "lat": 13.114589,
+      "lon": 77.619781,
+      "name": "Point 2",
+      "radius_km": 2
+    },
+    {
+      "grid": 3,
+      "lat": 13.086668,
+      "lon": 77.631626,
+      "name": "Point 3",
+      "radius_km": 2
+    },
+    {
+      "grid": 4,
+      "lat": 13.057071,
+      "lon": 77.65377,
+      "name": "Point 4",
+      "radius_km": 2
+    },
+    {
+      "grid": 5,
+      "lat": 13.032656,
+      "lon": 77.669907,
+      "name": "Point 5",
+      "radius_km": 2
+    },
+    {
+      "grid": 6,
+      "lat": 13.01359,
+      "lon": 77.691193,
+      "name": "Point 6",
+      "radius_km": 2
+    },
+    {
+      "grid": 7,
+      "lat": 13.007568,
+      "lon": 77.721062,
+      "name": "Point 7",
+      "radius_km": 2
+    },
+    {
+      "grid": 8,
+      "lat": 12.986828,
+      "lon": 77.752647,
+      "name": "Point 8",
+      "radius_km": 2
+    },
+    {
+      "grid": 9,
+      "lat": 12.949356,
+      "lon": 77.750244,
+      "name": "Point 9",
+      "radius_km": 2
+    },
+    {
+      "grid": 10,
+      "lat": 12.966085,
+      "lon": 77.721748,
+      "name": "Point 10",
+      "radius_km": 2
+    },
+    {
+      "grid": 11,
+      "lat": 12.986828,
+      "lon": 77.699776,
+      "name": "Point 11",
+      "radius_km": 2
+    },
+    {
+      "grid": 12,
+      "lat": 12.951698,
+      "lon": 77.694283,
+      "name": "Point 12",
+      "radius_km": 2
+    },
+    {
+      "grid": 13,
+      "lat": 12.925599,
+      "lon": 77.723808,
+      "name": "Point 13",
+      "radius_km": 2
+    },
+    {
+      "grid": 14,
+      "lat": 12.918237,
+      "lon": 77.687759,
+      "name": "Point 14",
+      "radius_km": 2
+    },
+    {
+      "grid": 15,
+      "lat": 12.909537,
+      "lon": 77.652397,
+      "name": "Point 15",
+      "radius_km": 2
+    },
+    {
+      "grid": 16,
+      "lat": 12.874397,
+      "lon": 77.657204,
+      "name": "Point 16",
+      "radius_km": 2
+    },
+    {
+      "grid": 17,
+      "lat": 12.88176,
+      "lon": 77.631454,
+      "name": "Point 17",
+      "radius_km": 2
+    },
+    {
+      "grid": 18,
+      "lat": 12.864021,
+      "lon": 77.602615,
+      "name": "Point 18",
+      "radius_km": 2
+    },
+    {
+      "grid": 19,
+      "lat": 12.855653,
+      "lon": 77.570343,
+      "name": "Point 19",
+      "radius_km": 2
+    },
+    {
+      "grid": 20,
+      "lat": 12.857661,
+      "lon": 77.538414,
+      "name": "Point 20",
+      "radius_km": 2
+    },
+    {
+      "grid": 21,
+      "lat": 12.887449,
+      "lon": 77.519531,
+      "name": "Point 21",
+      "radius_km": 2
+    },
+    {
+      "grid": 22,
+      "lat": 12.888453,
+      "lon": 77.489319,
+      "name": "Point 22",
+      "radius_km": 2
+    },
+    {
+      "grid": 23,
+      "lat": 12.913552,
+      "lon": 77.485886,
+      "name": "Point 23",
+      "radius_km": 2
+    },
+    {
+      "grid": 24,
+      "lat": 12.945007,
+      "lon": 77.496872,
+      "name": "Point 24",
+      "radius_km": 2
+    },
+    {
+      "grid": 25,
+      "lat": 12.975453,
+      "lon": 77.489662,
+      "name": "Point 25",
+      "radius_km": 2
+    },
+    {
+      "grid": 26,
+      "lat": 13.008906,
+      "lon": 77.488976,
+      "name": "Point 26",
+      "radius_km": 2
+    },
+    {
+      "grid": 27,
+      "lat": 13.043359,
+      "lon": 77.502022,
+      "name": "Point 27",
+      "radius_km": 2
+    },
+    {
+      "grid": 28,
+      "lat": 13.069446,
+      "lon": 77.525368,
+      "name": "Point 28",
+      "radius_km": 2
+    },
+    {
+      "grid": 29,
+      "lat": 13.088173,
+      "lon": 77.55558,
+      "name": "Point 29",
+      "radius_km": 2
+    },
+    {
+      "grid": 30,
+      "lat": 13.096867,
+      "lon": 77.580643,
+      "name": "Point 30",
+      "radius_km": 2
+    },
+    {
+      "grid": 31,
+      "lat": 13.080147,
+      "lon": 77.601929,
+      "name": "Point 31",
+      "radius_km": 2
+    },
+    {
+      "grid": 32,
+      "lat": 13.055734,
+      "lon": 77.619095,
+      "name": "Point 32",
+      "radius_km": 2
+    },
+    {
+      "grid": 33,
+      "lat": 13.024628,
+      "lon": 77.634201,
+      "name": "Point 33",
+      "radius_km": 2
+    },
+    {
+      "grid": 34,
+      "lat": 12.99954,
+      "lon": 77.659607,
+      "name": "Point 34",
+      "radius_km": 2
+    },
+    {
+      "grid": 35,
+      "lat": 12.967758,
+      "lon": 77.666473,
+      "name": "Point 35",
+      "radius_km": 2
+    },
+    {
+      "grid": 36,
+      "lat": 12.940657,
+      "lon": 77.661667,
+      "name": "Point 36",
+      "radius_km": 2
+    },
+    {
+      "grid": 37,
+      "lat": 12.958725,
+      "lon": 77.632141,
+      "name": "Point 37",
+      "radius_km": 2
+    },
+    {
+      "grid": 38,
+      "lat": 12.990173,
+      "lon": 77.627335,
+      "name": "Point 38",
+      "radius_km": 2
+    },
+    {
+      "grid": 39,
+      "lat": 13.064764,
+      "lon": 77.576866,
+      "name": "Point 39",
+      "radius_km": 2
+    },
+    {
+      "grid": 40,
+      "lat": 13.010913,
+      "lon": 77.600899,
+      "name": "Point 40",
+      "radius_km": 2
+    },
+    {
+      "grid": 41,
+      "lat": 12.975788,
+      "lon": 77.596092,
+      "name": "Point 41",
+      "radius_km": 2
+    },
+    {
+      "grid": 42,
+      "lat": 12.926603,
+      "lon": 77.626305,
+      "name": "Point 42",
+      "radius_km": 2
+    },
+    {
+      "grid": 43,
+      "lat": 12.902509,
+      "lon": 77.603989,
+      "name": "Point 43",
+      "radius_km": 2
+    },
+    {
+      "grid": 44,
+      "lat": 12.888788,
+      "lon": 77.576523,
+      "name": "Point 44",
+      "radius_km": 2
+    },
+    {
+      "grid": 45,
+      "lat": 12.88678,
+      "lon": 77.5494,
+      "name": "Point 45",
+      "radius_km": 2.4
+    },
+    {
+      "grid": 46,
+      "lat": 13.019611,
+      "lon": 77.522278,
+      "name": "Point 46",
+      "radius_km": 2.6
+    },
+    {
+      "grid": 47,
+      "lat": 13.017269,
+      "lon": 77.554893,
+      "name": "Point 47",
+      "radius_km": 2
+    },
+    {
+      "grid": 48,
+      "lat": 12.998202,
+      "lon": 77.574806,
+      "name": "Point 48",
+      "radius_km": 2
+    },
+    {
+      "grid": 49,
+      "lat": 12.983482,
+      "lon": 77.54528,
+      "name": "Point 49",
+      "radius_km": 2
+    },
+    {
+      "grid": 50,
+      "lat": 12.985824,
+      "lon": 77.517471,
+      "name": "Point 50",
+      "radius_km": 2
+    },
+    {
+      "grid": 51,
+      "lat": 12.955713,
+      "lon": 77.530861,
+      "name": "Point 51",
+      "radius_km": 2
+    },
+    {
+      "grid": 52,
+      "lat": 12.938984,
+      "lon": 77.601242,
+      "name": "Point 52",
+      "radius_km": 2
+    },
+    {
+      "grid": 53,
+      "lat": 12.922588,
+      "lon": 77.57206,
+      "name": "Point 53",
+      "radius_km": 2.4
+    },
+    {
+      "grid": 54,
+      "lat": 12.956048,
+      "lon": 77.56588,
+      "name": "Point 54",
+      "radius_km": 2
+    },
+    {
+      "grid": 55,
+      "lat": 13.037004,
+      "lon": 77.585449,
+      "name": "Point 55",
+      "radius_km": 2
+    },
+    {
+      "grid": 56,
+      "lat": 13.049379,
+      "lon": 77.55043,
+      "name": "Point 56",
+      "radius_km": 2
+    },
+    {
+      "grid": 57,
+      "lat": 12.91991,
+      "lon": 77.527771,
+      "name": "Point 57",
+      "radius_km": 2.5
+    }
+  ]
+}
